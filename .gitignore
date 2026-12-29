@@ -1,0 +1,11 @@
+.env
+data/
+*.keystore
+node_modules/
+
+build/
+.local-signing/
+*.apk
+*.idsig
+*.jks
+*.log
